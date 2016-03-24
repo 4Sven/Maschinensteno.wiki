@@ -1,2 +1,2 @@
 # Interessante Links
-*[Computerstenografie](http://computer-stenografie.beepworld.de/index.htm)
+* [Computerstenografie](http://computer-stenografie.beepworld.de/index.htm)
