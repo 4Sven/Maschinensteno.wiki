@@ -6,4 +6,4 @@
 * [UTOPEN](http://utopen.com/) (Stenoboard zum selbst bauen)
 
 ## OS X Development
-* [https://developer.apple.com/library/mac/technotes/tn2056/_index.html](Keyboardlayout anlegen)
+* [Keyboardlayout anlegen](https://developer.apple.com/library/mac/technotes/tn2056/_index.html)
