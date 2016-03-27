@@ -8,3 +8,4 @@
 ## OS X Development
 * [Keyboardlayout anlegen](https://developer.apple.com/library/mac/technotes/tn2056/_index.html)
 * [Konzept der Texteingabe](https://developer.apple.com/library/mac/documentation/TextFonts/Conceptual/CocoaTextArchitecture/TextEditing/TextEditing.html)
+* [IMK Server Input](https://developer.apple.com/library/mac/documentation/Cocoa/Reference/IMKServerInput_Additions/#//apple_ref/doc/constant_group/Info_Dictionary_Keys)
